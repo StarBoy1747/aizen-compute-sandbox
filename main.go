@@ -3,9 +3,9 @@ package main
 import "fmt"
 
 func Greet(name string) string {
-  return fmt.Sprintf("Hello, %s", name)
+	return fmt.Sprintf("Hello, %s", name)
 }
 
 func main() {
-  fmt.Printn(Greet("Aizen"))
+	fmt.Println(Greet("Aizen"))
 }
