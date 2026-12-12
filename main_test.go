@@ -2,10 +2,10 @@ package main
 
 import "testing"
 
-func TestGreet(t *test.T) {
+func TestGreet(t *testing.T) {
 	result := Greet("Aizen")
 	expected := "Hello, Aizen"
 	if result != expected {
-		t.Terrf("Greet() = %q, want %q", result, expected)
+		t.Errorf("Greet() = %q, want %q", result, expected)
 	}
 }
